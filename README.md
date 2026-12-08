@@ -43,3 +43,5 @@ PCHK and bus, and a virtual clock). See `CLAUDE.md` and `TODO.md`.
 Apache-2.0 (`LICENSE`). The protocol is ported from
 [pypck](https://github.com/alengwenus/pypck) by Andre Lengwenus (MIT): see
 `THIRD_PARTY_NOTICES.md`.
+
+LCN and its logo are trademarks of ISSENDORFF KG. This integration is unofficial and is not affiliated with, endorsed or sponsored by ISSENDORFF KG.

@@ -180,3 +180,4 @@ up to date at the end of every milestone.
   button gives the time left of a licence pause instead of trying; a turn off
   cancels a waiting LCN scene of the same module; lux capped to 100 000; set
   points are temperature sensors; categories lighting and protocols.
+- 2026-12-08 — Logo: permitted; header logo of https://www.lcn.eu/ (https://www.lcn.eu/wp-content/uploads/2021/12/LCN-Logo-Gelb-Weiss.png, 563x187, yellow and white version for a dark card, copied as is to assets/logo.png); https://www.lcn.eu/medienpaket/ asks only not to distort, recolour or alter the logos (kept) and suggests editorial or partnership use; https://www.lcn.eu/impressum/ only has a general copyright clause; holder read in the Impressum (publisher): ISSENDORFF KG.

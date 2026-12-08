@@ -106,3 +106,5 @@ no longer declared as such.
 - The modules that do not answer the scan can be listed in Ports.
 - The bus does not say which ports are wired: list them in Ports.
 - Docker is not used during development: the image was never run in Gladys.
+
+LCN and its logo are trademarks of ISSENDORFF KG. This integration is unofficial and is not affiliated with, endorsed or sponsored by ISSENDORFF KG.

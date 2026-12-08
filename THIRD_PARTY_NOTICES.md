@@ -54,3 +54,5 @@ under the same licence as this integration (Apache-2.0).
 
 LCN and LCN-PCHK are names of ISSENDORFF KG. This integration is not
 affiliated with it.
+
+LCN and its logo are trademarks of ISSENDORFF KG. This integration is unofficial and is not affiliated with, endorsed or sponsored by ISSENDORFF KG.

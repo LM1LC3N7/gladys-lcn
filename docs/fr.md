@@ -117,3 +117,5 @@ dès que le port n'est plus déclaré ainsi.
 - Le bus ne dit pas quels ports sont câblés : listez-les dans Ports.
 - Docker n'est pas utilisé pendant le développement : l'image n'a jamais
   tourné dans Gladys.
+
+LCN et son logo sont des marques d'ISSENDORFF KG. Cette intégration est non officielle, sans lien avec ISSENDORFF KG ni approuvée par ISSENDORFF KG.
